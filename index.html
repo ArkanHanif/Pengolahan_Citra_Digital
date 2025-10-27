@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operasi Morfologi | Arkan Hanif. A</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <h1>🧩 Morfologi Citra</h1>
+    <ul>
+      <li><a href="#intro">Pendahuluan</a></li>
+      <li><a href="#teori">Teori</a></li>
+      <li><a href="#demo">Eksperimen</a></li>
+      <li><a href="#kesimpulan">Kesimpulan</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header id="intro" class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h2>Digital Image Processing</h2>
+      <p><b>Operasi Morfologi pada Citra Biner</b> — Analisis bentuk, tepi, dan struktur objek menggunakan teknik Erosion, Dilation, Opening, dan Closing.</p>
+    </div>
+  </header>
+
+  <!-- ===== TEORI ===== -->
+  <section id="teori" class="section glass">
+    <h2>Dasar Teori Operasi Morfologi</h2>
+    <p>
+      Operasi morfologi merupakan metode pemrosesan citra yang memanfaatkan <b>structuring element</b> untuk menganalisis bentuk dan struktur dari objek citra.
+      Teknik ini banyak digunakan untuk memperbaiki bentuk citra biner, menghapus noise kecil, serta menonjolkan area penting seperti tepi objek.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Erosion</h3>
+        <p>Mengikis batas objek foreground. Cocok untuk menghapus noise kecil dan memisahkan objek berdekatan.</p>
+      </div>
+      <div class="card">
+        <h3>Dilation</h3>
+        <p>Memperluas area objek dan menutup lubang kecil di dalamnya. Efektif untuk memperjelas bentuk objek.</p>
+      </div>
+      <div class="card">
+        <h3>Opening</h3>
+        <p>Kombinasi <i>erosion</i> lalu <i>dilation</i>, digunakan untuk menghapus noise tanpa mengubah struktur utama.</p>
+      </div>
+      <div class="card">
+        <h3>Closing</h3>
+        <p>Kombinasi <i>dilation</i> lalu <i>erosion</i>, digunakan untuk menutup lubang di dalam objek.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DEMO ===== -->
+  <section id="demo" class="section">
+    <h2>Eksperimen: Visualisasi Operasi Morfologi</h2>
+    <p>Pilih salah satu filter di bawah ini untuk melihat hasil visual dari setiap operasi morfologi.</p>
+
+    <div class="button-bar">
+      <button onclick="showImage('original')">Original</button>
+      <button onclick="showImage('erosion')">Erosion</button>
+      <button onclick="showImage('dilation')">Dilation</button>
+      <button onclick="showImage('opening')">Opening</button>
+      <button onclick="showImage('closing')">Closing</button>
+      <button onclick="showImage('erosion_diff')">Erosion Diff</button>
+      <button onclick="showImage('dilation_diff')">Dilation Diff</button>
+      <button onclick="showImage('opening_diff')">Opening Diff</button>
+      <button onclick="showImage('closing_diff')">Closing Diff</button>
+    </div>
+
+    <div class="viewer glass">
+      <img id="filterImage" src="images/original.png" alt="Hasil Morfologi">
+      <p id="caption">Citra asli sebelum dilakukan proses morfologi.</p>
+    </div>
+  </section>
+
+  <!-- ===== KESIMPULAN ===== -->
+  <section id="kesimpulan" class="section glass">
+    <h2>Kesimpulan</h2>
+    <p>
+      Setiap operasi morfologi memiliki fungsi yang berbeda. Erosion mengurangi noise kecil, Dilation memperjelas bentuk,
+      Opening menghaluskan tepi objek, sedangkan Closing memperbaiki area berlubang. Kombinasi teknik-teknik ini sangat
+      berguna dalam <b>segmentasi objek</b> dan <b>analisis bentuk</b> pada citra digital.
+    </p>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Dibuat oleh <b>Arkan Hanif. A</b> | Pengolahan Citra Digital</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
